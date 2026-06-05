@@ -21,3 +21,8 @@ The complete project handoff, setup notes, architecture details, implementation 
 <img src="https://github.com/apache/airflow/blob/main/airflow-core/docs/img/logos/wordmark_1.png?raw=true" alt="Apache Airflow logo" width="260">
 
 This work is built on Apache Airflow. For upstream documentation and general Airflow usage, see the [Apache Airflow documentation](https://airflow.apache.org/docs/) and the [Apache Airflow GitHub repository](https://github.com/apache/airflow).
+
+---
+Team project built by Ishita Sinha, Kadambari Mirashi, Bhavesh Goyal and Aryaman Sharma.
+
+Original collaboration repo: https://github.com/bhaveshgoyal27/airflow
